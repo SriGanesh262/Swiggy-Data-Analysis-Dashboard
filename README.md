@@ -21,7 +21,7 @@ This project focuses on analyzing Swiggy food delivery data using Microsoft Exce
 - `swiggy_raw_data.xlsx` – Original dataset.
 - `Swiggy_Analysis_Dashboard.xlsx` – Excel analysis and dashboard.
 ## Dashboard Preview
-![Swiggy Dashboard](Dashboard/dashboard_preview.png)
+![Swiggy Dashboard](swiggy%20dashboard%20image.png)
 ## Key Learnings
 - Data organization and analysis using Excel.
 - Working with Pivot Tables.
